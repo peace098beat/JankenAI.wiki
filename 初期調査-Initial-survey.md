@@ -1,4 +1,4 @@
-#初期調査
+##初期調査
 
 「じゃんけんの勝率を上げるシンプルな方法」
 
@@ -18,7 +18,7 @@ http://kupc2012.contest.atcoder.jp/tasks/kupc2012_5
 
  
 
-Google Scholar
+##Google Scholar
 
 「繰り返し対戦型じゃんけんにおける戦略の特徴」1997年
 
@@ -37,6 +37,7 @@ http://www.kochi-tech.ac.jp/library/ron/2008/2008info/1090396.pdf
 http://ismrepo.ism.ac.jp/dspace/handle/10787/3551/
 
  
+## まじめに考えている人達
 
 伊藤 昭 Ito Akira 岐阜大学工学部
 
@@ -53,7 +54,7 @@ http://ci.nii.ac.jp/els/110007683781.pdf?id=ART0009497523&type=pdf&lang=jp&host=
 
  
 
-実装例
+## 実装例
 
 「Pythonでジャンケンゲーム作る(その1)」
 
