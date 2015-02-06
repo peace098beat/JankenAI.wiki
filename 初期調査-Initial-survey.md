@@ -30,14 +30,30 @@ http://repo.flib.u-fukui.ac.jp/dspace/bitstream/10098/3425/1/AN00215401-045-01-0
 
 http://www.kochi-tech.ac.jp/library/ron/2008/2008info/1090396.pdf
 
+## 公開されているじゃんけんデータ
+
 「じゃんけんデータ-石黒 真木夫 統計数理研究所 」2000年
 
 子供を対象に行ったじゃんけんゲームとの対戦結果データ。
 
 http://ismrepo.ism.ac.jp/dspace/handle/10787/3551/
 
+「AKB48第5回じゃんけん大会分析」
+
+AKB48 第5回じゃんけん大会A～Dブロックの1～3回戦の記録>  
+
+http://blog.goo.ne.jp/tedpapa/e/f76c236778fb3c5c25d4f9e7894abc8b
+
+AKB48 第5回じゃんけん大会E～Hブロックの1～3回戦の記録
+
+http://blog.goo.ne.jp/tedpapa/e/f7196fefb1d2030f9c92ddbab21741f2
+
+AKB48 第5回じゃんけん大会A～Hブロックの1回戦の全対戦表
+
+http://blog.goo.ne.jp/tedpapa/e/f27d6627910a34a3bb8cf8f1cab9844a
  
 ## まじめに考えている人達
+(上の人たちもまじめだとおもいます。)
 
 伊藤 昭 Ito Akira 岐阜大学工学部
 
