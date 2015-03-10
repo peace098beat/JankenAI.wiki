@@ -1,3 +1,3 @@
 Welcome to the JankenAI wiki!
 
-http://最強じゃんけん.com
+[最強じゃんけん](http://最強じゃんけん.com)
